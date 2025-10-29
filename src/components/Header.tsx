@@ -48,7 +48,7 @@ const Header: React.FC = () => {
 
         <div className="flex items-center justify-between">
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex space-x-8 ml-40">
+          <nav className="hidden md:flex space-x-8 ml-80">
             {navLinks.map((link) => (
               <button
                 key={link.href}
